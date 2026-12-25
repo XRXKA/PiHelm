@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+	color-scheme: dark;
+	--bg-base: #0f1115;
+	--bg-panel: #151922;
+	--bg-elevated: #1c2230;
+	--border-subtle: #283042;
+	--text-primary: #e6e9ef;
+	--text-muted: #8b95a7;
+	--accent: #4c8bf5;
+}
+
+html,
+body,
+#root {
+	height: 100%;
+	margin: 0;
+	background: var(--bg-base);
+	color: var(--text-primary);
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei UI", sans-serif;
+}
+
+* {
+	box-sizing: border-box;
+}
